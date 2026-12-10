@@ -1,0 +1,92 @@
+
+{
+  "schema": 1,
+  "group_order": "teyvat|special",
+  "groups": {
+    "teyvat": {
+      "name": "Teyvat",
+      "banners": "2|3"
+    },
+    "special": {
+      "name": "Special / All planets",
+      "banners": "1"
+    }
+  },
+  "banners": {
+    "1": {
+      "name": "Traveler's Wish",
+      "summary": "Premium banner. Not yet open.",
+      "color": "#f5c542",
+      "enabled": 0,
+      "currency": "astral_gems",
+      "cost": 160,
+      "high": 6,
+      "mid": 5,
+      "low": 3,
+      "rate_high": 15,
+      "rate_mid": 85,
+      "pity_high": 10,
+      "pity_mid": 0,
+      "counter_high": "pity6",
+      "counter_mid": "pity4",
+      "pool6": "",
+      "pool5": "diluc|mona|keqing",
+      "pool3": ""
+    },
+    "2": {
+      "name": "Winds of Mondstadt",
+      "summary": "Starter Mondstadt test banner.",
+      "color": "#4fc3a1",
+      "enabled": 1,
+      "currency": "primogems",
+      "cost": 160,
+      "high": 5,
+      "mid": 4,
+      "low": 3,
+      "rate_high": 5,
+      "rate_mid": 15,
+      "pity_high": 40,
+      "pity_mid": 10,
+      "counter_high": "pity5",
+      "counter_mid": "pity4",
+      "pool5": "diluc|mona",
+      "pool4": "lisa|kaeya|barbara|bennett",
+      "pool3": "coolsteel|slingshot|blacktassel|debateclub"
+    },
+    "3": {
+      "name": "Contracts of Liyue",
+      "summary": "Starter Liyue test banner.",
+      "color": "#d6aa48",
+      "enabled": 1,
+      "currency": "primogems",
+      "cost": 160,
+      "high": 5,
+      "mid": 4,
+      "low": 3,
+      "rate_high": 5,
+      "rate_mid": 15,
+      "pity_high": 40,
+      "pity_mid": 10,
+      "counter_high": "pity5",
+      "counter_mid": "pity4",
+      "pool5": "keqing",
+      "pool4": "xiangling|ningguang",
+      "pool3": "coolsteel|slingshot|blacktassel|debateclub"
+    }
+  },
+  "items": {
+    "diluc": {"name":"Diluc","rarity":5,"kind":"character","shard":"owned_01"},
+    "mona": {"name":"Mona","rarity":5,"kind":"character","shard":"owned_01"},
+    "lisa": {"name":"Lisa","rarity":4,"kind":"character","shard":"owned_01"},
+    "kaeya": {"name":"Kaeya","rarity":4,"kind":"character","shard":"owned_01"},
+    "barbara": {"name":"Barbara","rarity":4,"kind":"character","shard":"owned_01"},
+    "xiangling": {"name":"Xiangling","rarity":4,"kind":"character","shard":"owned_01"},
+    "bennett": {"name":"Bennett","rarity":4,"kind":"character","shard":"owned_01"},
+    "ningguang": {"name":"Ningguang","rarity":4,"kind":"character","shard":"owned_01"},
+    "keqing": {"name":"Keqing","rarity":5,"kind":"character","shard":"owned_01"},
+    "coolsteel": {"name":"Cool Steel","rarity":3,"kind":"weapon","shard":"owned_02"},
+    "slingshot": {"name":"Slingshot","rarity":3,"kind":"weapon","shard":"owned_02"},
+    "blacktassel": {"name":"Black Tassel","rarity":3,"kind":"weapon","shard":"owned_02"},
+    "debateclub": {"name":"Debate Club","rarity":3,"kind":"weapon","shard":"owned_02"}
+  }
+}

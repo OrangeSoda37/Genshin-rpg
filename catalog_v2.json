@@ -1,0 +1,180 @@
+
+{
+  "schema": 2,
+  "planet_order": "teyvat",
+  "special_banner": "1",
+
+  "currencies": {
+    "primogems": {
+      "name": "Primogems",
+      "emoji": "<:primogem:1580656136317571263>"
+    },
+    "astral_gems": {
+      "name": "Astral Gems",
+      "emoji": "<:astralgems:1580679983406514287>"
+    },
+    "mora": {
+      "name": "Mora",
+      "emoji": "<:mora:1580656166063570944>"
+    }
+  },
+
+  "planets": {
+    "teyvat": {
+      "name": "Teyvat",
+      "nations": "mondstadt"
+    }
+  },
+
+  "nations": {
+    "mondstadt": {
+      "name": "Mondstadt",
+      "planet": "teyvat",
+      "color": "#4fc3a1",
+      "banners": "2"
+    }
+  },
+
+  "rules": {
+    "standard": {
+      "currency": "primogems",
+      "cost": 160,
+      "rate5": 5,
+      "rate4": 15,
+      "rate3": 80,
+      "pity5": 40,
+      "pity4": 10,
+      "character_chance5": 50,
+      "guarantee5": 1
+    },
+    "premium": {
+      "currency": "astral_gems",
+      "cost": 160,
+      "rate6": 15,
+      "rate5": 85,
+      "pity6": 10,
+      "character_chance6": 50,
+      "guarantee6": 1
+    }
+  },
+
+  "banners": {
+    "1": {
+      "name": "Traveler's Wish",
+      "type": "premium",
+      "enabled": 0,
+      "color": "#f5c542",
+      "summary": "Exclusive rewards from across the universe.",
+      "pool6_characters": "",
+      "pool6_weapons": "",
+      "pool5": ""
+    },
+
+    "2": {
+      "name": "Winds of Mondstadt",
+      "type": "standard",
+      "planet": "teyvat",
+      "nation": "mondstadt",
+      "enabled": 1,
+      "color": "#4fc3a1",
+      "summary": "The winds of freedom guide your wishes.",
+      "pool5_characters": "diluc|jean",
+      "pool5_weapons": "wolfsgravestone|aquilafavonia",
+      "pool4_ref": "mondstadt4",
+      "pool3_ref": "common3"
+    }
+  },
+
+  "pools": {
+    "mondstadt4": {
+      "characters": "amber|barbara|bennett|dahlia|diona|fischl|kaeya|lisa|mika|noelle|prune|razor|rosaria|sucrose",
+      "weapons": "favoniussword|favoniusgreatsword|favoniuslance|favoniuswarbow|favoniuscodex|sacrificialsword|sacrificialgreatsword|sacrificialbow|sacrificialfragments"
+    },
+    "common3": {
+      "weapons": "coolsteel|slingshot|blacktassel|debateclub|magicguide"
+    }
+  },
+
+  "items": {
+    "diluc": {
+      "name": "Diluc",
+      "kind": "character",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "mondstadt",
+      "element": "pyro",
+      "weapon_type": "claymore",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "jean": {
+      "name": "Jean",
+      "kind": "character",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "mondstadt",
+      "element": "anemo",
+      "weapon_type": "sword",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+
+    "amber": {"name":"Amber","kind":"character","rarity":4,"planet":"teyvat","nation":"mondstadt","element":"pyro","weapon_type":"bow","shard":"owned_01"},
+    "barbara": {"name":"Barbara","kind":"character","rarity":4,"planet":"teyvat","nation":"mondstadt","element":"hydro","weapon_type":"catalyst","shard":"owned_01"},
+    "bennett": {"name":"Bennett","kind":"character","rarity":4,"planet":"teyvat","nation":"mondstadt","element":"pyro","weapon_type":"sword","shard":"owned_01"},
+    "dahlia": {"name":"Dahlia","kind":"character","rarity":4,"planet":"teyvat","nation":"mondstadt","element":"hydro","weapon_type":"sword","shard":"owned_01"},
+    "diona": {"name":"Diona","kind":"character","rarity":4,"planet":"teyvat","nation":"mondstadt","element":"cryo","weapon_type":"bow","shard":"owned_01"},
+    "fischl": {"name":"Fischl","kind":"character","rarity":4,"planet":"teyvat","nation":"mondstadt","element":"electro","weapon_type":"bow","shard":"owned_01"},
+    "kaeya": {"name":"Kaeya","kind":"character","rarity":4,"planet":"teyvat","nation":"mondstadt","element":"cryo","weapon_type":"sword","shard":"owned_01"},
+    "lisa": {"name":"Lisa","kind":"character","rarity":4,"planet":"teyvat","nation":"mondstadt","element":"electro","weapon_type":"catalyst","shard":"owned_01"},
+    "mika": {"name":"Mika","kind":"character","rarity":4,"planet":"teyvat","nation":"mondstadt","element":"cryo","weapon_type":"polearm","shard":"owned_01"},
+    "noelle": {"name":"Noelle","kind":"character","rarity":4,"planet":"teyvat","nation":"mondstadt","element":"geo","weapon_type":"claymore","shard":"owned_01"},
+    "prune": {"name":"Prune","kind":"character","rarity":4,"planet":"teyvat","nation":"mondstadt","element":"anemo","weapon_type":"catalyst","shard":"owned_01"},
+    "razor": {"name":"Razor","kind":"character","rarity":4,"planet":"teyvat","nation":"mondstadt","element":"electro","weapon_type":"claymore","shard":"owned_01"},
+    "rosaria": {"name":"Rosaria","kind":"character","rarity":4,"planet":"teyvat","nation":"mondstadt","element":"cryo","weapon_type":"polearm","shard":"owned_01"},
+    "sucrose": {"name":"Sucrose","kind":"character","rarity":4,"planet":"teyvat","nation":"mondstadt","element":"anemo","weapon_type":"catalyst","shard":"owned_01"},
+
+    "wolfsgravestone": {
+      "name": "Wolf's Gravestone",
+      "kind": "weapon",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "mondstadt",
+      "weapon_type": "claymore",
+      "associated_character": "diluc",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "aquilafavonia": {
+      "name": "Aquila Favonia",
+      "kind": "weapon",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "mondstadt",
+      "weapon_type": "sword",
+      "associated_character": "jean",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+
+    "favoniussword": {"name":"Favonius Sword","kind":"weapon","rarity":4,"weapon_type":"sword","nation":"mondstadt","shard":"owned_02"},
+    "favoniusgreatsword": {"name":"Favonius Greatsword","kind":"weapon","rarity":4,"weapon_type":"claymore","nation":"mondstadt","shard":"owned_02"},
+    "favoniuslance": {"name":"Favonius Lance","kind":"weapon","rarity":4,"weapon_type":"polearm","nation":"mondstadt","shard":"owned_02"},
+    "favoniuswarbow": {"name":"Favonius Warbow","kind":"weapon","rarity":4,"weapon_type":"bow","nation":"mondstadt","shard":"owned_02"},
+    "favoniuscodex": {"name":"Favonius Codex","kind":"weapon","rarity":4,"weapon_type":"catalyst","nation":"mondstadt","shard":"owned_02"},
+    "sacrificialsword": {"name":"Sacrificial Sword","kind":"weapon","rarity":4,"weapon_type":"sword","nation":"mondstadt","shard":"owned_02"},
+    "sacrificialgreatsword": {"name":"Sacrificial Greatsword","kind":"weapon","rarity":4,"weapon_type":"claymore","nation":"mondstadt","shard":"owned_02"},
+    "sacrificialbow": {"name":"Sacrificial Bow","kind":"weapon","rarity":4,"weapon_type":"bow","nation":"mondstadt","shard":"owned_02"},
+    "sacrificialfragments": {"name":"Sacrificial Fragments","kind":"weapon","rarity":4,"weapon_type":"catalyst","nation":"mondstadt","shard":"owned_02"},
+
+    "coolsteel": {"name":"Cool Steel","kind":"weapon","rarity":3,"weapon_type":"sword","shard":"owned_02"},
+    "slingshot": {"name":"Slingshot","kind":"weapon","rarity":3,"weapon_type":"bow","shard":"owned_02"},
+    "blacktassel": {"name":"Black Tassel","kind":"weapon","rarity":3,"weapon_type":"polearm","shard":"owned_02"},
+    "debateclub": {"name":"Debate Club","kind":"weapon","rarity":3,"weapon_type":"claymore","shard":"owned_02"},
+    "magicguide": {"name":"Magic Guide","kind":"weapon","rarity":3,"weapon_type":"catalyst","shard":"owned_02"}
+  }
+}

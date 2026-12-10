@@ -22,6 +22,7 @@
   "planets": {
     "teyvat": {
       "name": "Teyvat",
+      "emoji": "<:teyvat:1580721282918646061>",
       "nations": "mondstadt"
     }
   },
@@ -29,6 +30,7 @@
   "nations": {
     "mondstadt": {
       "name": "Mondstadt",
+      "emoji": "<:mondstadt:1580721285540090027>",
       "planet": "teyvat",
       "color": "#4fc3a1",
       "banners": "2|3|4|5|6"

@@ -148,8 +148,65 @@
     }
   },
 
-  "items": {
-    "diluc": {
+  "items": { 
+"aether": {
+  "name": "Aether",
+  "emoji": "<:aether:1580811205352628335>",
+  "kind": "character",
+  "rarity": 5,
+  "planet": "teyvat",
+  "nation": "none",
+  "element": "none",
+  "weapon_type": "sword",
+  "max_level": 90,
+  "max_constellation": 6,
+  "starter": 1,
+  "shard": "owned_01"
+},
+"lumine": {
+  "name": "Lumine",
+  "emoji": "<:lumine:1580811207013572812>",
+  "kind": "character",
+  "rarity": 5,
+  "planet": "teyvat",
+  "nation": "none",
+  "element": "none",
+  "weapon_type": "sword",
+  "max_level": 90,
+  "max_constellation": 6,
+  "starter": 1,
+  "shard": "owned_01"
+},
+"aetheroriginalsword": {
+  "name": "Aether's Original Sword",
+  "emoji": "<:aetheroriginalsword:1580813788767064095>",
+  "kind": "weapon",
+  "rarity": 5,
+  "planet": "teyvat",
+  "nation": "none",
+  "weapon_type": "sword",
+  "associated_character": "aether",
+  "max_level": 90,
+  "max_refinement": 5,
+  "starter": 1,
+  "shard": "owned_02"
+},
+"lumineoriginalsword": {
+  "name": "Lumine's Original Sword",
+  "emoji": "<:lumineoriginalsword:1580813790176346252>",
+  "kind": "weapon",
+  "rarity": 5,
+  "planet": "teyvat",
+  "nation": "none",
+  "weapon_type": "sword",
+  "associated_character": "lumine",
+  "max_level": 90,
+  "max_refinement": 5,
+  "starter": 1,
+  "shard": "owned_02"
+},
+
+  "diluc": {
       "name": "Diluc",
       "emoji": "<:diluc:1580707879382421595>",
       "kind": "character",

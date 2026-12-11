@@ -3,7 +3,6 @@
   "schema": 2,
   "planet_order": "teyvat",
   "special_banner": "1",
-
   "currencies": {
     "primogems": {
       "name": "Primogems",
@@ -18,7 +17,6 @@
       "emoji": "<:mora:1580656166063570944>"
     }
   },
-
   "planets": {
     "teyvat": {
       "name": "Teyvat",
@@ -26,7 +24,6 @@
       "nations": "mondstadt"
     }
   },
-
   "nations": {
     "mondstadt": {
       "name": "Mondstadt",
@@ -36,16 +33,17 @@
       "banners": "2|3|4|5|6"
     }
   },
-
   "rules": {
     "standard": {
       "currency": "primogems",
       "cost": 160,
-      "rate5": 5,
+      "rate5": 1,
       "rate4": 15,
-      "rate3": 80,
-      "pity5": 40,
+      "rate3": 84,
+      "pity5": 90,
       "pity4": 10,
+      "soft_pity5_start": 74,
+      "soft_pity5_increment": 6,
       "character_chance5": 50,
       "guarantee5": 1
     },
@@ -59,7 +57,6 @@
       "guarantee6": 1
     }
   },
-
   "banners": {
     "1": {
       "name": "Traveler's Wish",
@@ -137,7 +134,6 @@
       "pool3_ref": "common3"
     }
   },
-
   "pools": {
     "mondstadt4": {
       "characters": "amber|barbara|bennett|dahlia|diona|fischl|kaeya|lisa|mika|noelle|prune|razor|rosaria|sucrose",
@@ -147,66 +143,64 @@
       "weapons": "coolsteel|slingshot|blacktassel|debateclub|magicguide"
     }
   },
-
-  "items": { 
-"aether": {
-  "name": "Aether",
-  "emoji": "<:aether:1580811205352628335>",
-  "kind": "character",
-  "rarity": 5,
-  "planet": "teyvat",
-  "nation": "none",
-  "element": "none",
-  "weapon_type": "sword",
-  "max_level": 90,
-  "max_constellation": 6,
-  "starter": 1,
-  "shard": "owned_01"
-},
-"lumine": {
-  "name": "Lumine",
-  "emoji": "<:lumine:1580811207013572812>",
-  "kind": "character",
-  "rarity": 5,
-  "planet": "teyvat",
-  "nation": "none",
-  "element": "none",
-  "weapon_type": "sword",
-  "max_level": 90,
-  "max_constellation": 6,
-  "starter": 1,
-  "shard": "owned_01"
-},
-"aetheroriginalsword": {
-  "name": "Aether's Original Sword",
-  "emoji": "<:aetheroriginalsword:1580813788767064095>",
-  "kind": "weapon",
-  "rarity": 5,
-  "planet": "teyvat",
-  "nation": "none",
-  "weapon_type": "sword",
-  "associated_character": "aether",
-  "max_level": 90,
-  "max_refinement": 5,
-  "starter": 1,
-  "shard": "owned_02"
-},
-"lumineoriginalsword": {
-  "name": "Lumine's Original Sword",
-  "emoji": "<:lumineoriginalsword:1580813790176346252>",
-  "kind": "weapon",
-  "rarity": 5,
-  "planet": "teyvat",
-  "nation": "none",
-  "weapon_type": "sword",
-  "associated_character": "lumine",
-  "max_level": 90,
-  "max_refinement": 5,
-  "starter": 1,
-  "shard": "owned_02"
-},
-
-  "diluc": {
+  "items": {
+    "aether": {
+      "name": "Aether",
+      "emoji": "<:aether:1580811205352628335>",
+      "kind": "character",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "none",
+      "element": "none",
+      "weapon_type": "sword",
+      "max_level": 90,
+      "max_constellation": 6,
+      "starter": 1,
+      "shard": "owned_01"
+    },
+    "lumine": {
+      "name": "Lumine",
+      "emoji": "<:lumine:1580811207013572812>",
+      "kind": "character",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "none",
+      "element": "none",
+      "weapon_type": "sword",
+      "max_level": 90,
+      "max_constellation": 6,
+      "starter": 1,
+      "shard": "owned_01"
+    },
+    "aetheroriginalsword": {
+      "name": "Aether's Original Sword",
+      "emoji": "<:aetheroriginalsword:1580813788767064095>",
+      "kind": "weapon",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "none",
+      "weapon_type": "sword",
+      "associated_character": "aether",
+      "max_level": 90,
+      "max_refinement": 5,
+      "starter": 1,
+      "shard": "owned_02"
+    },
+    "lumineoriginalsword": {
+      "name": "Lumine's Original Sword",
+      "emoji": "<:lumineoriginalsword:1580813790176346252>",
+      "kind": "weapon",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "none",
+      "weapon_type": "sword",
+      "associated_character": "lumine",
+      "max_level": 90,
+      "max_refinement": 5,
+      "starter": 1,
+      "shard": "owned_02"
+    },
+    "diluc": {
       "name": "Diluc",
       "emoji": "<:diluc:1580707879382421595>",
       "kind": "character",
@@ -336,7 +330,6 @@
       "max_constellation": 6,
       "shard": "owned_01"
     },
-
     "amber": {
       "name": "Amber",
       "emoji": "<:amber:1580704688792412301>",
@@ -519,7 +512,6 @@
       "max_constellation": 6,
       "shard": "owned_01"
     },
-
     "wolfsgravestone": {
       "name": "Wolf's Gravestone",
       "emoji": "<:wolfsgravestone:1580712563006505111>",
@@ -650,7 +642,6 @@
       "max_refinement": 5,
       "shard": "owned_02"
     },
-
     "favoniussword": {
       "name": "Favonius Sword",
       "emoji": "<:favoniussword:1580713572416364659>",
@@ -759,7 +750,6 @@
       "max_refinement": 5,
       "shard": "owned_02"
     },
-
     "coolsteel": {
       "name": "Cool Steel",
       "emoji": "<:coolsteel:1580715330534248590>",

@@ -37,9 +37,9 @@
     "standard": {
       "currency": "primogems",
       "cost": 160,
-      "rate5": 1,
+      "rate5": 0.6,
       "rate4": 15,
-      "rate3": 84,
+      "rate3": 84.4,
       "pity5": 90,
       "pity4": 10,
       "soft_pity5_start": 74,

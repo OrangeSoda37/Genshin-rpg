@@ -20,7 +20,7 @@
     "teyvat": {
       "name": "Teyvat",
       "emoji": "<:teyvat:1580721282918646061>",
-      "nations": "mondstadt|liyue|inazuma|sumeru|fontaine|natlan"
+      "nations": "mondstadt|liyue|inazuma|sumeru|fontaine|natlan|nodkrai"
     }
   },
   "nations": {
@@ -65,6 +65,13 @@
       "planet": "teyvat",
       "color": "#E85D3F",
       "banners": "27|28|29|30"
+    },
+    "nodkrai": {
+      "name": "Nod-Krai",
+      "emoji": "<:NodKrai_Emblem_Night1:1581742521980031237>",
+      "planet": "teyvat",
+      "color": "#637FA8",
+      "banners": "31|32|33"
     }
   },
   "rules": {
@@ -478,6 +485,45 @@
       "pool5_weapons": "vividnotions|athousandblazingsuns",
       "pool4_ref": "natlan4",
       "pool3_ref": "common3"
+    },
+    "31": {
+      "name": "Echoes of the Frostmoon",
+      "type": "standard",
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "enabled": 1,
+      "color": "#637FA8",
+      "summary": "Follow the echoes of the moon and the ancient Frostmoon Scions.",
+      "pool5_characters": "columbina|lauma",
+      "pool5_weapons": "nocturnescurtaincall|nightweaverslookingglass",
+      "pool4_ref": "nodkrai4",
+      "pool3_ref": "common3"
+    },
+    "32": {
+      "name": "Lanterns in the Darkness",
+      "type": "standard",
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "enabled": 1,
+      "color": "#637FA8",
+      "summary": "Discover the guardians and guiding lights of Nod-Krai.",
+      "pool5_characters": "flins|ineffa",
+      "pool5_weapons": "bloodsoakedruins|fracturedhalo",
+      "pool4_ref": "nodkrai4",
+      "pool3_ref": "common3"
+    },
+    "33": {
+      "name": "Secrets Beneath the Moon",
+      "type": "standard",
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "enabled": 1,
+      "color": "#637FA8",
+      "summary": "Uncover the mysteries and wonders beneath the moonlit sky.",
+      "pool5_characters": "nefer|linnea",
+      "pool5_weapons": "reliquaryoftruth|goldenfrostboundoath",
+      "pool4_ref": "nodkrai4",
+      "pool3_ref": "common3"
     }
   },
   "pools": {
@@ -507,6 +553,10 @@
     "natlan4": {
       "characters": "iansan|ifa|kachina|ororon",
       "weapons": "ashgravendrinkinghorn|calamityofeshu|chainbreaker|earthshaker|flameforgedinsight|flowerwreathedfeathers|fluteofezpitzal|footprintoftherainbow|fruitfulhook|mountainbracingbolt|rainbowserpentsrainbow|ringofyaxche|sturdybone|talkingstick|waveridingwhirl"
+    },
+    "nodkrai4": {
+      "characters": "aino|illuga|jahoda",
+      "weapons": "blackmarrowlantern|dawningfrost|etherlightspindlelute|masterkey|moonweaversdawn|prospectorsshovel|sacrificersstaff|serenityscall|snarehook"
     }
   },
   "items": {
@@ -3503,6 +3553,309 @@
       "planet": "teyvat",
       "nation": "natlan",
       "weapon_type": "catalyst",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "columbina": {
+      "name": "Columbina",
+      "emoji": "<:Columbina_Item:1581742525377421513>",
+      "kind": "character",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "element": "hydro",
+      "weapon_type": "catalyst",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "flins": {
+      "name": "Flins",
+      "emoji": "<:Flins_Item:1581742527743135976>",
+      "kind": "character",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "element": "electro",
+      "weapon_type": "polearm",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "ineffa": {
+      "name": "Ineffa",
+      "emoji": "<:Ineffa_Item:1581742530586738789>",
+      "kind": "character",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "element": "electro",
+      "weapon_type": "polearm",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "lauma": {
+      "name": "Lauma",
+      "emoji": "<:Lauma_Item:1581742533850038343>",
+      "kind": "character",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "element": "dendro",
+      "weapon_type": "catalyst",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "linnea": {
+      "name": "Linnea",
+      "emoji": "<:Linnea_Item:1581742536861421609>",
+      "kind": "character",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "element": "geo",
+      "weapon_type": "bow",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "nefer": {
+      "name": "Nefer",
+      "emoji": "<:Nefer_Item:1581742540246220940>",
+      "kind": "character",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "element": "dendro",
+      "weapon_type": "catalyst",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "aino": {
+      "name": "Aino",
+      "emoji": "<:Aino_Item:1581743557100703985>",
+      "kind": "character",
+      "rarity": 4,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "element": "hydro",
+      "weapon_type": "claymore",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "illuga": {
+      "name": "Illuga",
+      "emoji": "<:Illuga_Item:1581743562200981685>",
+      "kind": "character",
+      "rarity": 4,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "element": "geo",
+      "weapon_type": "polearm",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "jahoda": {
+      "name": "Jahoda",
+      "emoji": "<:Jahoda_Item:1581743567464960030>",
+      "kind": "character",
+      "rarity": 4,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "element": "anemo",
+      "weapon_type": "bow",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "bloodsoakedruins": {
+      "name": "Bloodsoaked Ruins",
+      "emoji": "<:Weapon_Bloodsoaked_Ruins_2nd:1581745038721818815>",
+      "kind": "weapon",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "polearm",
+      "associated_character": "flins",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "fracturedhalo": {
+      "name": "Fractured Halo",
+      "emoji": "<:Weapon_Fractured_Halo_2nd:1581745041427398687>",
+      "kind": "weapon",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "polearm",
+      "associated_character": "ineffa",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "goldenfrostboundoath": {
+      "name": "Golden Frostbound Oath",
+      "emoji": "<:Weapon_Golden_Frostbound_Oath_2n:1581745043532816394>",
+      "kind": "weapon",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "bow",
+      "associated_character": "linnea",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "nightweaverslookingglass": {
+      "name": "Nightweaver's Looking Glass",
+      "emoji": "<:Weapon_Nightweavers_Looking_Glas:1581745045797605458>",
+      "kind": "weapon",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "catalyst",
+      "associated_character": "lauma",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "nocturnescurtaincall": {
+      "name": "Nocturne's Curtain Call",
+      "emoji": "<:Weapon_Nocturnes_Curtain_Call_2n:1581745048616444094>",
+      "kind": "weapon",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "catalyst",
+      "associated_character": "columbina",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "reliquaryoftruth": {
+      "name": "Reliquary of Truth",
+      "emoji": "<:Weapon_Reliquary_of_Truth_2nd:1581745050985955490>",
+      "kind": "weapon",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "catalyst",
+      "associated_character": "nefer",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "blackmarrowlantern": {
+      "name": "Blackmarrow Lantern",
+      "emoji": "<:Weapon_Blackmarrow_Lantern_2nd:1581746847171616862>",
+      "kind": "weapon",
+      "rarity": 4,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "catalyst",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "dawningfrost": {
+      "name": "Dawning Frost",
+      "emoji": "<:Weapon_Dawning_Frost_2nd:1581746850392703016>",
+      "kind": "weapon",
+      "rarity": 4,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "catalyst",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "etherlightspindlelute": {
+      "name": "Etherlight Spindlelute",
+      "emoji": "<:Weapon_Etherlight_Spindlelute_2n:1581746852762615888>",
+      "kind": "weapon",
+      "rarity": 4,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "catalyst",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "masterkey": {
+      "name": "Master Key",
+      "emoji": "<:Weapon_Master_Key_2nd:1581746855392575488>",
+      "kind": "weapon",
+      "rarity": 4,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "claymore",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "moonweaversdawn": {
+      "name": "Moonweaver's Dawn",
+      "emoji": "<:Weapon_Moonweavers_Dawn_2nd:1581746858571858112>",
+      "kind": "weapon",
+      "rarity": 4,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "sword",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "prospectorsshovel": {
+      "name": "Prospector's Shovel",
+      "emoji": "<:Weapon_Prospectors_Shovel_2nd:1581746863080611991>",
+      "kind": "weapon",
+      "rarity": 4,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "polearm",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "sacrificersstaff": {
+      "name": "Sacrificer's Staff",
+      "emoji": "<:Weapon_Sacrificers_Staff_2nd:1581746865077227530>",
+      "kind": "weapon",
+      "rarity": 4,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "polearm",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "serenityscall": {
+      "name": "Serenity's Call",
+      "emoji": "<:Weapon_Serenitys_Call_2nd:1581746867077644350>",
+      "kind": "weapon",
+      "rarity": 4,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "sword",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "snarehook": {
+      "name": "Snare Hook",
+      "emoji": "<:Weapon_Snare_Hook_2nd:1581746869229592596>",
+      "kind": "weapon",
+      "rarity": 4,
+      "planet": "teyvat",
+      "nation": "nodkrai",
+      "weapon_type": "bow",
       "max_level": 90,
       "max_refinement": 5,
       "shard": "owned_02"

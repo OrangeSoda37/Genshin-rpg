@@ -105,11 +105,21 @@
     "premium": {
       "currency": "astral_gems",
       "cost": 160,
-      "rate6": 15,
-      "rate5": 85,
-      "pity6": 10,
-      "character_chance6": 50,
-      "guarantee6": 1
+      "rate6": 1,
+      "rate5": 8,
+      "rate4": 91,
+      "rate3": 0,
+      "pity6": 50,
+      "pity5": 10,
+      "soft_pity6_start": 40,
+      "soft_pity6_increment": 5,
+      "preferred_chance6": 75,
+      "character_chance5": 50,
+      "character_chance4": 50,
+      "guarantee6": 1,
+      "exchange_primogems_per_astral_gem": 10,
+      "pity_group": "premium",
+      "guarantee_scope": "preferred_kind"
     }
   },
   "banners": {
@@ -616,6 +626,34 @@
       "pool5_weapons": "azurelight|angelosheptades",
       "pool4_ref": "none4",
       "pool3_ref": "common3"
+    },
+    "40": {
+      "name": "Traveler's Wish — Teyvat Characters",
+      "type": "premium",
+      "planet": "teyvat",
+      "enabled": 0,
+      "access": "developer",
+      "color": "#dc4444",
+      "summary": "Teyvat premium character rate-up. Exclusive 6-star rewards; 4-star and 5-star rewards from Teyvat.",
+      "preferred_kind": "character",
+      "pity_group": "premium",
+      "pool4_ref": "premium_teyvat4",
+      "pool5_ref": "premium_teyvat5",
+      "pool6_ref": "premium_teyvat6"
+    },
+    "41": {
+      "name": "Traveler's Wish — Teyvat Weapons",
+      "type": "premium",
+      "planet": "teyvat",
+      "enabled": 0,
+      "access": "developer",
+      "color": "#dc4444",
+      "summary": "Teyvat premium weapon rate-up. Exclusive 6-star rewards; 4-star and 5-star rewards from Teyvat.",
+      "preferred_kind": "weapon",
+      "pity_group": "premium",
+      "pool4_ref": "premium_teyvat4",
+      "pool5_ref": "premium_teyvat5",
+      "pool6_ref": "premium_teyvat6"
     }
   },
   "pools": {
@@ -657,6 +695,18 @@
     "none4": {
       "characters": "amber|barbara|bennett|dahlia|diona|fischl|kaeya|lisa|mika|noelle|prune|razor|rosaria|sucrose|beidou|chongyun|gaming|lanyan|ningguang|xiangling|xingqiu|xinyan|yanfei|yaoyao|yunjin|gorou|kirara|kujousara|kukishinobu|sayu|shikanoinheizou|thoma|candace|collei|dori|faruzan|kaveh|layla|sethos|charlotte|chevreuse|freminet|lynette|iansan|ifa|kachina|ororon|aino|illuga|jahoda|alyosha|valeriy",
       "weapons": "favoniussword|favoniusgreatsword|favoniuslance|favoniuswarbow|favoniuscodex|sacrificialsword|sacrificialgreatsword|sacrificialbow|sacrificialfragments|blackcliffagate|blackclifflongsword|blackcliffpole|blackcliffslasher|blackcliffwarbow|prototypeamber|prototypearchaic|prototypecrescent|prototyperancour|prototypestarglitter|lithicblade|lithicspear|akuoumaru|amenomakageuchi|hakushinring|hamayumi|kagotsurubeisshin|katsuragikirinagamasa|kitaincrossspear|mouunsmoon|oathsworneye|thecatch|toukaboushigure|wavebreakersfin|dialoguesofthedesertsages|endoftheline|forestregalia|fruitoffulfillment|ibispiercer|kingssquire|makhairaaquamarine|moonpiercer|sapwoodblade|scionoftheblazingsun|wanderingevenstar|xiphosmoonlight|balladoftheboundlessblue|finaleofthedeep|fleuvecendreferryman|flowingpurity|portablepowersaw|prospectorsdrill|rangegauge|rightfulreward|songofstillness|swordofnarzissenkreuz|thedockhandsassistant|tidalshadow|ultimateoverlordsmegamagicsword|ashgravendrinkinghorn|calamityofeshu|chainbreaker|earthshaker|flameforgedinsight|flowerwreathedfeathers|fluteofezpitzal|footprintoftherainbow|fruitfulhook|mountainbracingbolt|rainbowserpentsrainbow|ringofyaxche|sturdybone|talkingstick|waveridingwhirl|blackmarrowlantern|dawningfrost|etherlightspindlelute|masterkey|moonweaversdawn|prospectorsshovel|sacrificersstaff|serenityscall|snarehook|bladeofatonement|blazinglionfang|breezebornerefrain|clashofkings|covenantoffrostandsnow|echoesoftheheart|emberwell|forgedbythegoldenmelody|frostbreath|hereticsmoltenblade|jadevista|newbough|silverlight|songofthevigil|wintersheavyheart"
+    },
+    "premium_teyvat4": {
+      "characters": "aino|alyosha|amber|barbara|beidou|bennett|candace|charlotte|chevreuse|chongyun|collei|dahlia|diona|dori|faruzan|fischl|freminet|gaming|gorou|iansan|ifa|illuga|jahoda|kachina|kaeya|kaveh|kirara|kujousara|kukishinobu|lanyan|layla|lisa|lynette|mika|ningguang|noelle|ororon|prune|razor|rosaria|sayu|sethos|shikanoinheizou|sucrose|thoma|valeriy|xiangling|xingqiu|xinyan|yanfei|yaoyao|yunjin",
+      "weapons": "akuoumaru|amenomakageuchi|ashgravendrinkinghorn|balladoftheboundlessblue|blackcliffagate|blackclifflongsword|blackcliffpole|blackcliffslasher|blackcliffwarbow|blackmarrowlantern|bladeofatonement|blazinglionfang|breezebornerefrain|calamityofeshu|chainbreaker|clashofkings|covenantoffrostandsnow|dawningfrost|dialoguesofthedesertsages|earthshaker|echoesoftheheart|emberwell|endoftheline|etherlightspindlelute|favoniuscodex|favoniusgreatsword|favoniuslance|favoniussword|favoniuswarbow|finaleofthedeep|flameforgedinsight|fleuvecendreferryman|flowerwreathedfeathers|flowingpurity|fluteofezpitzal|footprintoftherainbow|forestregalia|forgedbythegoldenmelody|frostbreath|fruitfulhook|fruitoffulfillment|hakushinring|hamayumi|hereticsmoltenblade|ibispiercer|jadevista|kagotsurubeisshin|katsuragikirinagamasa|kingssquire|kitaincrossspear|lithicblade|lithicspear|makhairaaquamarine|masterkey|moonpiercer|moonweaversdawn|mountainbracingbolt|mouunsmoon|newbough|oathsworneye|portablepowersaw|prospectorsdrill|prospectorsshovel|prototypeamber|prototypearchaic|prototypecrescent|prototyperancour|prototypestarglitter|rainbowserpentsrainbow|rangegauge|rightfulreward|ringofyaxche|sacrificersstaff|sacrificialbow|sacrificialfragments|sacrificialgreatsword|sacrificialsword|sapwoodblade|scionoftheblazingsun|serenityscall|silverlight|snarehook|songofstillness|songofthevigil|sturdybone|swordofnarzissenkreuz|talkingstick|thecatch|thedockhandsassistant|tidalshadow|toukaboushigure|ultimateoverlordsmegamagicsword|wanderingevenstar|wavebreakersfin|waveridingwhirl|wintersheavyheart|xiphosmoonlight"
+    },
+    "premium_teyvat5": {
+      "characters": "albedo|alhaitham|anastasya|aratakiitto|arlecchino|baizhu|chasca|chiori|citlali|clorinde|columbina|cyno|danica|dehya|diluc|durin|emilie|escoffier|eula|flins|furina|ganyu|hutao|ineffa|jean|kaedeharakazuha|kamisatoayaka|kamisatoayato|keqing|kinich|klee|lauma|linnea|lohen|lyney|mavuika|mitya|mona|mualani|nahida|navia|nefer|neuvillette|nicole|nilou|odette|qiqi|raidenshogun|sandrone|sangonomiyakokomi|shenhe|sigewinne|skirk|tartaglia|tighnari|varesa|varka|venti|vesna|vodyanitsa|wanderer|wriothesley|xianyun|xiao|xilonen|yaemiko|yelan|yoimiya|yumemizukimizuki|zhongli|zibai",
+      "weapons": "absolution|amosbow|angelosheptades|aquasimulacra|aquilafavonia|astralvulturescrimsonplumage|ateaspoonoftranscendence|athameartis|athousandblazingsuns|athousandfloatingdreams|azurelight|beaconofthereedsea|beyondthechrysalis|bloodsoakedruins|calamityqueller|cashflowsupervision|cranesechoingcall|crimsonmoonssemblance|daybreakchronicles|disasterandremorse|engulfinglightning|everlastingmoonglow|fangofthemountainking|fracturedhalo|freedomsworn|gestofthemightywolf|goldenfrostboundoath|harangeppakufutsu|hunterspath|hymnofthemaelstrom|jadefallssplendor|kagurasverity|keyofkhajnisut|lightbearingmoonshard|lightoffoliarincision|lostprayer|lumidouceelegy|mistsplitterreforged|nightweaverslookingglass|nocturnescurtaincall|peakpatrolsong|polarstar|primordialjadecutter|primordialjadewingedspear|redhornstonethresher|reliquaryoftruth|silverdawn|silvershowerheartstrings|skywardatlas|skywardblade|songofbrokenpines|splendoroftranquilwaters|staffofhoma|staffofthescarletsands|starcallerswatch|starsealededict|summitshaper|sunnymorningsleepin|surfsup|symphonistofscents|thefirstgreatmagic|thunderingpulse|tomeoftheeternalflow|torrentsofspring|tulaytullahsremembrance|urakumisugiri|verdict|vividnotions|vortexvanquisher|whitelakefrostfeather|wolfsgravestone"
+    },
+    "premium_teyvat6": {
+      "characters": "alice|asmoday|barbeloth|dainsleif|istaroth|naberius|rerir|rhinedottir|ronova",
+      "weapons": "barnstokkr|dodocosguidetoabsolutelyeverything|echoesofeternity|edictoftheheavenlyorder|genesisoflife|logseims|requiemofthefallen|threadsofdestiny|twilightsoath"
     }
   },
   "items": {
@@ -4451,6 +4501,241 @@
       "max_level": 90,
       "max_refinement": 5,
       "shard": "owned_02"
+    },
+    "asmoday": {
+      "name": "Asmoday",
+      "emoji": "<:Untitled14_20261214091300:1582057506480590908>",
+      "kind": "character",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "element": "none",
+      "weapon_type": "bow",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "edictoftheheavenlyorder": {
+      "name": "Edict of the Heavenly Order",
+      "emoji": "<:Untitled15_20261214120207:1582095784093159617>",
+      "kind": "weapon",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "weapon_type": "bow",
+      "associated_character": "asmoday",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "istaroth": {
+      "name": "Istaroth",
+      "emoji": "<:Untitled14_20261214091250:1582057508472885449>",
+      "kind": "character",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "element": "none",
+      "weapon_type": "catalyst",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "echoesofeternity": {
+      "name": "Echoes of Eternity",
+      "emoji": "<:Untitled16_20261214104957:1582095786009690224>",
+      "kind": "weapon",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "weapon_type": "catalyst",
+      "associated_character": "istaroth",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "ronova": {
+      "name": "Ronova",
+      "emoji": "<:Untitled14_20261214091507:1582057512612397199>",
+      "kind": "character",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "element": "none",
+      "weapon_type": "polearm",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "requiemofthefallen": {
+      "name": "Requiem of the Fallen",
+      "emoji": "<:Untitled17_20261214111409:1582095787482161272>",
+      "kind": "weapon",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "weapon_type": "polearm",
+      "associated_character": "ronova",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "naberius": {
+      "name": "Naberius",
+      "emoji": "<:Untitled14_20261214091706:1582057514546241737>",
+      "kind": "character",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "element": "none",
+      "weapon_type": "catalyst",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "genesisoflife": {
+      "name": "Genesis of Life",
+      "emoji": "<:Untitled16_20261214112104:1582095789172457593>",
+      "kind": "weapon",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "weapon_type": "catalyst",
+      "associated_character": "naberius",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "dainsleif": {
+      "name": "Dainsleif",
+      "emoji": "<:Untitled14_20261214091809:1582057517117210634>",
+      "kind": "character",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "element": "none",
+      "weapon_type": "sword",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "twilightsoath": {
+      "name": "Twilight's Oath",
+      "emoji": "<:Untitled18_20261214112840:1582095791118618704>",
+      "kind": "weapon",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "weapon_type": "sword",
+      "associated_character": "dainsleif",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "alice": {
+      "name": "Alice",
+      "emoji": "<:Untitled14_20261214092130:1582057519042535504>",
+      "kind": "character",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "element": "pyro",
+      "weapon_type": "catalyst",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "dodocosguidetoabsolutelyeverything": {
+      "name": "Dodoco's Guide to Absolutely Everything",
+      "emoji": "<:Untitled16_20261214114127:1582095792833827087>",
+      "kind": "weapon",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "weapon_type": "catalyst",
+      "associated_character": "alice",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "rhinedottir": {
+      "name": "Rhinedottir",
+      "emoji": "<:Untitled14_20261214092354:1582057521026437281>",
+      "kind": "character",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "element": "none",
+      "weapon_type": "sword",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "logseims": {
+      "name": "Logseims",
+      "emoji": "<:Weapon_Appearance_Serpent_Devour:1582095794910138398>",
+      "kind": "weapon",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "weapon_type": "sword",
+      "associated_character": "rhinedottir",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "rerir": {
+      "name": "Rerir",
+      "emoji": "<:Untitled14_20261214092453:1582057522855149608>",
+      "kind": "character",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "element": "none",
+      "weapon_type": "polearm",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "barnstokkr": {
+      "name": "Barnstokkr",
+      "emoji": "<:Weapon_Appearance_Shattered_Moon:1582095796721946674>",
+      "kind": "weapon",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "weapon_type": "polearm",
+      "associated_character": "rerir",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "barbeloth": {
+      "name": "Barbeloth",
+      "emoji": "<:Untitled14_20261214092614:1582057524587405353>",
+      "kind": "character",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "element": "none",
+      "weapon_type": "bow",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "threadsofdestiny": {
+      "name": "Threads of Destiny",
+      "emoji": "<:Untitled15_20261214114733:1582095799020687400>",
+      "kind": "weapon",
+      "rarity": 6,
+      "planet": "teyvat",
+      "nation": "none",
+      "weapon_type": "bow",
+      "associated_character": "barbeloth",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
     }
-  }
+  },
+  "premium_banner_order": "40|41"
 }

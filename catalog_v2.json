@@ -20,7 +20,7 @@
     "teyvat": {
       "name": "Teyvat",
       "emoji": "<:teyvat:1580721282918646061>",
-      "nations": "mondstadt|liyue|inazuma|sumeru|fontaine|natlan|nodkrai|snezhnaya"
+      "nations": "mondstadt|liyue|inazuma|sumeru|fontaine|natlan|nodkrai|snezhnaya|none"
     }
   },
   "nations": {
@@ -79,6 +79,13 @@
       "planet": "teyvat",
       "color": "#A8D8EA",
       "banners": "34|35|36|37|38"
+    },
+    "none": {
+      "name": "Unaffiliated",
+      "emoji": "<:traveler:1581029885269254264>",
+      "planet": "teyvat",
+      "color": "#A99BC9",
+      "banners": "39"
     }
   },
   "rules": {
@@ -596,6 +603,19 @@
       "pool5_weapons": "silverdawn|beyondthechrysalis",
       "pool4_ref": "snezhnaya4",
       "pool3_ref": "common3"
+    },
+    "39": {
+      "name": "Beyond the Seven",
+      "type": "standard",
+      "planet": "teyvat",
+      "nation": "none",
+      "enabled": 1,
+      "color": "#A99BC9",
+      "summary": "Meet extraordinary travelers whose paths lie beyond the borders of Teyvat’s nations.",
+      "pool5_characters": "skirk|nicole",
+      "pool5_weapons": "azurelight|angelosheptades",
+      "pool4_ref": "none4",
+      "pool3_ref": "common3"
     }
   },
   "pools": {
@@ -633,6 +653,10 @@
     "snezhnaya4": {
       "characters": "alyosha|valeriy",
       "weapons": "bladeofatonement|blazinglionfang|breezebornerefrain|clashofkings|covenantoffrostandsnow|echoesoftheheart|emberwell|forgedbythegoldenmelody|frostbreath|hereticsmoltenblade|jadevista|newbough|silverlight|songofthevigil|wintersheavyheart"
+    },
+    "none4": {
+      "characters": "amber|barbara|bennett|dahlia|diona|fischl|kaeya|lisa|mika|noelle|prune|razor|rosaria|sucrose|beidou|chongyun|gaming|lanyan|ningguang|xiangling|xingqiu|xinyan|yanfei|yaoyao|yunjin|gorou|kirara|kujousara|kukishinobu|sayu|shikanoinheizou|thoma|candace|collei|dori|faruzan|kaveh|layla|sethos|charlotte|chevreuse|freminet|lynette|iansan|ifa|kachina|ororon|aino|illuga|jahoda|alyosha|valeriy",
+      "weapons": "favoniussword|favoniusgreatsword|favoniuslance|favoniuswarbow|favoniuscodex|sacrificialsword|sacrificialgreatsword|sacrificialbow|sacrificialfragments|blackcliffagate|blackclifflongsword|blackcliffpole|blackcliffslasher|blackcliffwarbow|prototypeamber|prototypearchaic|prototypecrescent|prototyperancour|prototypestarglitter|lithicblade|lithicspear|akuoumaru|amenomakageuchi|hakushinring|hamayumi|kagotsurubeisshin|katsuragikirinagamasa|kitaincrossspear|mouunsmoon|oathsworneye|thecatch|toukaboushigure|wavebreakersfin|dialoguesofthedesertsages|endoftheline|forestregalia|fruitoffulfillment|ibispiercer|kingssquire|makhairaaquamarine|moonpiercer|sapwoodblade|scionoftheblazingsun|wanderingevenstar|xiphosmoonlight|balladoftheboundlessblue|finaleofthedeep|fleuvecendreferryman|flowingpurity|portablepowersaw|prospectorsdrill|rangegauge|rightfulreward|songofstillness|swordofnarzissenkreuz|thedockhandsassistant|tidalshadow|ultimateoverlordsmegamagicsword|ashgravendrinkinghorn|calamityofeshu|chainbreaker|earthshaker|flameforgedinsight|flowerwreathedfeathers|fluteofezpitzal|footprintoftherainbow|fruitfulhook|mountainbracingbolt|rainbowserpentsrainbow|ringofyaxche|sturdybone|talkingstick|waveridingwhirl|blackmarrowlantern|dawningfrost|etherlightspindlelute|masterkey|moonweaversdawn|prospectorsshovel|sacrificersstaff|serenityscall|snarehook|bladeofatonement|blazinglionfang|breezebornerefrain|clashofkings|covenantoffrostandsnow|echoesoftheheart|emberwell|forgedbythegoldenmelody|frostbreath|hereticsmoltenblade|jadevista|newbough|silverlight|songofthevigil|wintersheavyheart"
     }
   },
   "items": {
@@ -4372,6 +4396,58 @@
       "planet": "teyvat",
       "nation": "snezhnaya",
       "weapon_type": "catalyst",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "skirk": {
+      "name": "Skirk",
+      "emoji": "<:Skirk_Item1:1581852134486311003>",
+      "kind": "character",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "none",
+      "element": "cryo",
+      "weapon_type": "sword",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "nicole": {
+      "name": "Nicole",
+      "emoji": "<:Nicole_Item:1581852137233588347>",
+      "kind": "character",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "none",
+      "element": "pyro",
+      "weapon_type": "catalyst",
+      "max_level": 90,
+      "max_constellation": 6,
+      "shard": "owned_01"
+    },
+    "azurelight": {
+      "name": "Azurelight",
+      "emoji": "<:Weapon_Azurelight_2nd:1581852139062427844>",
+      "kind": "weapon",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "none",
+      "weapon_type": "sword",
+      "associated_character": "skirk",
+      "max_level": 90,
+      "max_refinement": 5,
+      "shard": "owned_02"
+    },
+    "angelosheptades": {
+      "name": "Angelos' Heptades",
+      "emoji": "<:Weapon_Angelos27_Heptades_2nd:1581852141386072155>",
+      "kind": "weapon",
+      "rarity": 5,
+      "planet": "teyvat",
+      "nation": "none",
+      "weapon_type": "catalyst",
+      "associated_character": "nicole",
       "max_level": 90,
       "max_refinement": 5,
       "shard": "owned_02"

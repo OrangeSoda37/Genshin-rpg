@@ -631,7 +631,7 @@
       "name": "Traveler's Wish — Teyvat Characters",
       "type": "premium",
       "planet": "teyvat",
-      "enabled": 0,
+      "enabled": 1,
       "access": "developer",
       "color": "#dc4444",
       "summary": "Teyvat premium character rate-up. Exclusive 6-star rewards; 4-star and 5-star rewards from Teyvat.",

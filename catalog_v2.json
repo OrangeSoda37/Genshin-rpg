@@ -117,7 +117,7 @@
       "character_chance5": 50,
       "character_chance4": 50,
       "guarantee6": 1,
-      "exchange_primogems_per_astral_gem": 10,
+      "exchange_primogems_per_astral_gem": 15,
       "pity_group": "premium",
       "guarantee_scope": "preferred_kind"
     }

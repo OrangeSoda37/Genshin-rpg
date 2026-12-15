@@ -1,0 +1,40 @@
+
+{
+  "schema": 1,
+  "version": "1.0",
+  "item_order": "astralcompass",
+  "items": {
+    "astralcompass": {
+      "name": "Astral Compass",
+      "emoji": "🧭",
+      "rarity": 5,
+      "type": "key_item",
+      "description": "A mysterious artifact capable of harnessing energy from distant stars and transforming it into Astral Gems.",
+      "origin": "unknown",
+      "unique": true,
+      "tradable": false,
+      "consumable": false,
+      "usable": true,
+      "upgradeable": true,
+      "max_level": 3,
+      "levels": {
+        "1": {
+          "name": "Astral Compass",
+          "exchange_rate": 15
+        },
+        "2": {
+          "name": "Awakened Astral Compass",
+          "exchange_rate": 13
+        },
+        "3": {
+          "name": "Transcendent Astral Compass",
+          "exchange_rate": 10
+        }
+      },
+      "unlocks": [
+        "travelers_wish",
+        "astral_exchange"
+      ]
+    }
+  }
+}
